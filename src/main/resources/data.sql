@@ -1,0 +1,21 @@
+INSERT INTO author (name) VALUES ('J.K. Rowling');
+INSERT INTO author (name) VALUES ('George R.R. Martin');
+INSERT INTO author (name) VALUES ('J.R.R. Tolkien');
+INSERT INTO author (name) VALUES ('Agatha Christie');
+INSERT INTO author (name) VALUES ('Stephen King');
+INSERT INTO author (name) VALUES ('Isaac Asimov');
+INSERT INTO author (name) VALUES ('Arthur C. Clarke');
+INSERT INTO author (name) VALUES ('Frank Herbert');
+INSERT INTO author (name) VALUES ('Ray Bradbury');
+INSERT INTO author (name) VALUES ('Douglas Adams');
+
+INSERT INTO book (title, author_id) VALUES ('Harry Potter and the Sorcerer''s Stone', 1);
+INSERT INTO book (title, author_id) VALUES ('A Game of Thrones', 2);
+INSERT INTO book (title, author_id) VALUES ('The Fellowship of the Ring', 3);
+INSERT INTO book (title, author_id) VALUES ('Murder on the Orient Express', 4);
+INSERT INTO book (title, author_id) VALUES ('The Shining', 5);
+INSERT INTO book (title, author_id) VALUES ('Foundation', 6);
+INSERT INTO book (title, author_id) VALUES ('2001: A Space Odyssey', 7);
+INSERT INTO book (title, author_id) VALUES ('Dune', 8);
+INSERT INTO book (title, author_id) VALUES ('Fahrenheit 451', 9);
+INSERT INTO book (title, author_id) VALUES ('The Hitchhiker''s Guide to the Galaxy', 10);
